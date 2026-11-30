@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,300</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,362</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>696</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>44</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,302</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,367</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>700</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>45</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-a589652a-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-a589652a-light.svg">
-  <img src="assets/calendar-a589652a-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,300 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-0a859290-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-0a859290-light.svg">
+  <img src="assets/calendar-0a859290-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,302 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/community.proxmox">community.proxmox</a> on 29 November, 05:20 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/VLMEvalKit">VLMEvalKit</a> on 30 November, 14:06 IST</sub></p>
 
 ### Recently merged
 
@@ -30,6 +30,11 @@
 </p>
 
 <p>
+<a href="https://github.com/zellij-org/zellij/pull/5862"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Stop stdin_pump spinning after stdin EOF</b><br>
+<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.4k</sub>
+</p>
+
+<p>
 <a href="https://github.com/traefik/traefik/pull/14253"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix Gateway API conformance report and CRS ruleset links</b><br>
 <sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;65.8k</sub>
 </p>
@@ -40,13 +45,8 @@
 </p>
 
 <p>
-<a href="https://github.com/nektos/act/pull/6234"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Match GitHub remotes with ports and git:// URLs again</b><br>
-<sub><a href="https://github.com/nektos/act/pull/6234">nektos/act#6234</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;31&nbsp;Oct&nbsp;&nbsp;·&nbsp; ★&nbsp;72.8k</sub>
-</p>
-
-<p>
-<a href="https://github.com/go-gitea/gitea/pull/40049"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Remove git remote when deleting a push mirror</b><br>
-<sub><a href="https://github.com/go-gitea/gitea/pull/40049">go-gitea/gitea#40049</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;31&nbsp;Oct&nbsp;&nbsp;·&nbsp; ★&nbsp;59.4k</sub>
+<a href="https://github.com/huggingface/diffusers/pull/15151"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix stale links to moved and renamed files</b><br>
+<sub><a href="https://github.com/huggingface/diffusers/pull/15151">huggingface/diffusers#15151</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;5&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;35k</sub>
 </p>
 
 <p><sub><a href="https://github.com/search?q=author%3Asarankumar1325%20author%3Aswsarancodes%20is%3Apr%20is%3Amerged&amp;type=pullrequests">All merged pull requests</a></sub></p>
@@ -54,8 +54,8 @@
 ### Commits in the last 30 days
 
 <p>
-<a href="https://github.com/sarankumar1325/url-shortner"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>118</b>&ensp;<a href="https://github.com/sarankumar1325/url-shortner">url-shortner</a><br>
-<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="11%" height="8" alt=""></a>&ensp;<b>31</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
+<a href="https://github.com/sarankumar1325/url-shortner"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>119</b>&ensp;<a href="https://github.com/sarankumar1325/url-shortner">url-shortner</a><br>
+<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="10%" height="8" alt=""></a>&ensp;<b>31</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
 <a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="10%" height="8" alt=""></a>&ensp;<b>29</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
 <a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="9%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
 <a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="8%" height="8" alt=""></a>&ensp;<b>23</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a>
