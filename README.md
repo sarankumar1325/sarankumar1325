@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,302</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,367</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>700</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>45</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,319</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,382</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>712</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>46</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-0a859290-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-0a859290-light.svg">
-  <img src="assets/calendar-0a859290-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,302 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-2bb7f24e-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-2bb7f24e-light.svg">
+  <img src="assets/calendar-2bb7f24e-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,319 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/VLMEvalKit">VLMEvalKit</a> on 30 November, 14:06 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/mcp-scanner">mcp-scanner</a> on 1 December, 05:22 IST</sub></p>
 
 ### Recently merged
 
@@ -36,7 +36,7 @@
 
 <p>
 <a href="https://github.com/traefik/traefik/pull/14253"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix Gateway API conformance report and CRS ruleset links</b><br>
-<sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;65.8k</sub>
+<sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;65.9k</sub>
 </p>
 
 <p>
@@ -54,9 +54,9 @@
 ### Commits in the last 30 days
 
 <p>
-<a href="https://github.com/sarankumar1325/url-shortner"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>119</b>&ensp;<a href="https://github.com/sarankumar1325/url-shortner">url-shortner</a><br>
-<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="10%" height="8" alt=""></a>&ensp;<b>31</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
-<a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="10%" height="8" alt=""></a>&ensp;<b>29</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
-<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="9%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
-<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="8%" height="8" alt=""></a>&ensp;<b>23</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a>
+<a href="https://github.com/sarankumar1325/url-shortner"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>41</b>&ensp;<a href="https://github.com/sarankumar1325/url-shortner">url-shortner</a><br>
+<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="30%" height="8" alt=""></a>&ensp;<b>31</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
+<a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="28%" height="8" alt=""></a>&ensp;<b>29</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
+<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="25%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
+<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="22%" height="8" alt=""></a>&ensp;<b>23</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a>
 </p>
