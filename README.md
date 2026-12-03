@@ -7,21 +7,21 @@
 </picture>
 
 <p>
-<b>3,355</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,399</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>729</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>47</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,388</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,418</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>741</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>48</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-1a8bc962-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-1a8bc962-light.svg">
-  <img src="assets/calendar-1a8bc962-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,355 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-28ff6234-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-28ff6234-light.svg">
+  <img src="assets/calendar-28ff6234-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,388 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/terraform-provider-linode">terraform-provider-linode</a> on 2 December, 04:22 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/swsarancodes/goGit">goGit</a> on 3 December, 12:09 IST</sub></p>
 
 ### Recently merged
 
 <p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.4k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.5k</sub>
 </p>
 
 <p>
@@ -31,7 +31,7 @@
 
 <p>
 <a href="https://github.com/zellij-org/zellij/pull/5862"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Stop stdin_pump spinning after stdin EOF</b><br>
-<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.4k</sub>
+<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.5k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/docling-project/docling/pull/5037"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep an image caption with its picture</b><br>
-<sub><a href="https://github.com/docling-project/docling/pull/5037">docling-project/docling#5037</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;6&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;71.3k</sub>
+<sub><a href="https://github.com/docling-project/docling/pull/5037">docling-project/docling#5037</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;6&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;71.4k</sub>
 </p>
 
 <p>
