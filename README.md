@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,404</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,419</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>743</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>49</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,423</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,426</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>748</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>49</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-155a63de-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-155a63de-light.svg">
-  <img src="assets/calendar-155a63de-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,404 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-ee174aee-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-ee174aee-light.svg">
+  <img src="assets/calendar-ee174aee-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,423 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/adfinis-helm-charts">adfinis-helm-charts</a> on 3 December, 21:23 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/tao">tao</a> on 5 December, 01:53 IST</sub></p>
 
 ### Recently merged
 
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/docling-project/docling/pull/5037"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep an image caption with its picture</b><br>
-<sub><a href="https://github.com/docling-project/docling/pull/5037">docling-project/docling#5037</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;6&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;71.4k</sub>
+<sub><a href="https://github.com/docling-project/docling/pull/5037">docling-project/docling#5037</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;6&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;71.5k</sub>
 </p>
 
 <p>
