@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,388</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,418</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>741</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>48</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,404</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,419</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>743</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>49</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-28ff6234-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-28ff6234-light.svg">
-  <img src="assets/calendar-28ff6234-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,388 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-155a63de-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-155a63de-light.svg">
+  <img src="assets/calendar-155a63de-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,404 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/swsarancodes/goGit">goGit</a> on 3 December, 12:09 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/adfinis-helm-charts">adfinis-helm-charts</a> on 3 December, 21:23 IST</sub></p>
 
 ### Recently merged
 
@@ -36,7 +36,7 @@
 
 <p>
 <a href="https://github.com/traefik/traefik/pull/14253"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix Gateway API conformance report and CRS ruleset links</b><br>
-<sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;65.9k</sub>
+<sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;66k</sub>
 </p>
 
 <p>
