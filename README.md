@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,482</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,439</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>758</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>50</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,569</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,469</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>773</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>50</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-11a0fc29-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-11a0fc29-light.svg">
-  <img src="assets/calendar-11a0fc29-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,482 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-f5ef00a0-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-f5ef00a0-light.svg">
+  <img src="assets/calendar-f5ef00a0-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,569 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/sed">sed</a> on 5 December, 13:26 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/n8n-hosting">n8n-hosting</a> on 6 December, 02:02 IST</sub></p>
 
 ### Recently merged
 
@@ -58,5 +58,5 @@
 <a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="37%" height="8" alt=""></a>&ensp;<b>29</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
 <a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="36%" height="8" alt=""></a>&ensp;<b>28</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a><br>
 <a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="34%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
-<a href="https://github.com/glsec/glsec"><img src="assets/bar.svg" width="15%" height="8" alt=""></a>&ensp;<b>12</b>&ensp;<a href="https://github.com/glsec/glsec">glsec/glsec</a>
+<a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="22%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a>
 </p>
