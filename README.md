@@ -7,21 +7,26 @@
 </picture>
 
 <p>
-<b>3,423</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,426</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>748</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>49</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,482</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,439</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>758</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>50</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-ee174aee-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-ee174aee-light.svg">
-  <img src="assets/calendar-ee174aee-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,423 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-11a0fc29-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-11a0fc29-light.svg">
+  <img src="assets/calendar-11a0fc29-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,482 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/tao">tao</a> on 5 December, 01:53 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/sed">sed</a> on 5 December, 13:26 IST</sub></p>
 
 ### Recently merged
 
 <p>
+<a href="https://github.com/OpenBMB/MiniCPM-V/pull/1166"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Report generation errors instead of raising NameError</b><br>
+<sub><a href="https://github.com/OpenBMB/MiniCPM-V/pull/1166">OpenBMB/MiniCPM-V#1166</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;27&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;27.2k</sub>
+</p>
+
+<p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.5k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.6k</sub>
 </p>
 
 <p>
@@ -42,11 +47,6 @@
 <p>
 <a href="https://github.com/docling-project/docling/pull/5037"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep an image caption with its picture</b><br>
 <sub><a href="https://github.com/docling-project/docling/pull/5037">docling-project/docling#5037</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;6&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;71.5k</sub>
-</p>
-
-<p>
-<a href="https://github.com/huggingface/diffusers/pull/15151"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix stale links to moved and renamed files</b><br>
-<sub><a href="https://github.com/huggingface/diffusers/pull/15151">huggingface/diffusers#15151</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;5&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;35k</sub>
 </p>
 
 <p><sub><a href="https://github.com/search?q=author%3Asarankumar1325%20author%3Aswsarancodes%20is%3Apr%20is%3Amerged&amp;type=pullrequests">All merged pull requests</a></sub></p>
