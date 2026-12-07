@@ -7,13 +7,13 @@
 </picture>
 
 <p>
-<b>3,650</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,500</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>805</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>51</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,665</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,507</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>808</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>52</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-c601ddea-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-c601ddea-light.svg">
-  <img src="assets/calendar-c601ddea-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,650 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-9068424b-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-9068424b-light.svg">
+  <img src="assets/calendar-9068424b-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,665 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
 <p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/sno-station-skills">sno-station-skills</a> on 6 December, 21:38 IST</sub></p>
 
@@ -31,7 +31,7 @@
 
 <p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.6k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.7k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/zellij-org/zellij/pull/5862"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Stop stdin_pump spinning after stdin EOF</b><br>
-<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.5k</sub>
+<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.6k</sub>
 </p>
 
 <p>
