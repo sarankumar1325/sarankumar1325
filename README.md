@@ -7,21 +7,21 @@
 </picture>
 
 <p>
-<b>3,665</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,507</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>808</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>52</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,683</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,521</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>821</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>53</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-9068424b-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-9068424b-light.svg">
-  <img src="assets/calendar-9068424b-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,665 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-00f0b918-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-00f0b918-light.svg">
+  <img src="assets/calendar-00f0b918-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,683 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/sno-station-skills">sno-station-skills</a> on 6 December, 21:38 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 8 December, 03:43 IST</sub></p>
 
 ### Recently merged
 
 <p>
-<a href="https://github.com/uutils/coreutils/pull/16312"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pathchk: reject a 256-byte file name with -p, like GNU</b><br>
-<sub><a href="https://github.com/uutils/coreutils/pull/16312">uutils/coreutils#16312</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;29&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;24.5k</sub>
+<a href="https://github.com/nrwl/nx/pull/37576"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep Node's conditions container type in the resolve hook</b><br>
+<sub><a href="https://github.com/nrwl/nx/pull/37576">nrwl/nx#37576</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;7&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;29.5k</sub>
 </p>
 
 <p>
@@ -31,7 +31,7 @@
 
 <p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.7k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.6k</sub>
 </p>
 
 <p>

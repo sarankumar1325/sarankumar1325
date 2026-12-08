@@ -5,13 +5,13 @@
   ],
   "calendar": {
     "start": "2025-12-07",
-    "counts": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,301,405,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,280,22,1,1,20,35,29,13,31,188,86,13]
+    "counts": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,303,406,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,280,22,1,1,20,35,29,13,31,188,86,26,2]
   },
-  "commits": 1507,
-  "merged": 808,
+  "commits": 1521,
+  "merged": 821,
   "push": {
-    "repo": "sarankumar1325/sno-station-skills",
-    "at": "2026-12-06T16:08:02Z"
+    "repo": "sarankumar1325/docs-1",
+    "at": "2026-12-07T22:13:41Z"
   },
   "pulls": [
     {
@@ -19,7 +19,7 @@
       "number": 16614,
       "title": "docs(api): pass the required argument in two Window examples",
       "url": "https://github.com/tauri-apps/tauri/pull/16614",
-      "stars": 113700,
+      "stars": 113600,
       "mergedAt": "2026-11-22T15:29:54Z"
     },
     {
@@ -67,7 +67,7 @@
       "number": 9573,
       "title": "MUL-8277 fix(issues): load every Gantt page when the server caps page size",
       "url": "https://github.com/multica-ai/multica/pull/9573",
-      "stars": 59400,
+      "stars": 59500,
       "mergedAt": "2026-10-27T03:52:12Z"
     },
     {
@@ -128,11 +128,11 @@
     },
     {
       "repo": "nrwl/nx",
-      "number": 37606,
-      "title": "fix(testing): infer the serve task from bunx-prefixed playwright webServer commands",
-      "url": "https://github.com/nrwl/nx/pull/37606",
+      "number": 37576,
+      "title": "fix(core): keep Node's conditions container type in the resolve hook",
+      "url": "https://github.com/nrwl/nx/pull/37576",
       "stars": 29500,
-      "mergedAt": "2026-10-26T16:38:31Z"
+      "mergedAt": "2026-12-07T16:40:36Z"
     },
     {
       "repo": "huggingface/lerobot",
@@ -195,7 +195,7 @@
       "number": 28144,
       "title": "fix(react-compiler): keep the optional chain through a non-null assertion",
       "url": "https://github.com/oxc-project/oxc/pull/28144",
-      "stars": 23800,
+      "stars": 23900,
       "mergedAt": "2026-10-26T09:35:40Z"
     },
     {
@@ -245,6 +245,11 @@
         "commits": 14
       },
       {
+        "repo": "MervinPraison/PraisonAI",
+        "url": "https://github.com/MervinPraison/PraisonAI",
+        "commits": 10
+      },
+      {
         "repo": "provlift/provlift",
         "url": "https://github.com/provlift/provlift",
         "commits": 10
@@ -253,11 +258,6 @@
         "repo": "uutils/findutils",
         "url": "https://github.com/uutils/findutils",
         "commits": 10
-      },
-      {
-        "repo": "akshaysharma1088/dataranger",
-        "url": "https://github.com/akshaysharma1088/dataranger",
-        "commits": 9
       }
     ],
     "quarter": [
@@ -274,7 +274,7 @@
       {
         "repo": "swsarancodes/Manicule",
         "url": "https://github.com/swsarancodes/Manicule",
-        "commits": 53
+        "commits": 51
       },
       {
         "repo": "sarankumar1325/pgbot",
