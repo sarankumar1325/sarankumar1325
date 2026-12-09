@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,720</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,533</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>833</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>53</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,751</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,539</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>837</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>54</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-615f3b5e-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-615f3b5e-light.svg">
-  <img src="assets/calendar-615f3b5e-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,720 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-c81801e5-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-c81801e5-light.svg">
+  <img src="assets/calendar-c81801e5-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,751 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/opentui">opentui</a> on 8 December, 19:01 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/flux2">flux2</a> on 9 December, 16:50 IST</sub></p>
 
 ### Recently merged
 
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/zellij-org/zellij/pull/5862"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Stop stdin_pump spinning after stdin EOF</b><br>
-<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.6k</sub>
+<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.7k</sub>
 </p>
 
 <p>
