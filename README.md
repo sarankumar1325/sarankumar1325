@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,785</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,558</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>844</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>55</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,833</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,559</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>845</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>55</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-10c9c76b-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-10c9c76b-light.svg">
-  <img src="assets/calendar-10c9c76b-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,785 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-5bbd493e-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-5bbd493e-light.svg">
+  <img src="assets/calendar-5bbd493e-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,833 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 10 December, 05:15 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/opencti">opencti</a> on 10 December, 17:33 IST</sub></p>
 
 ### Recently merged
 
