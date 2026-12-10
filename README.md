@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,751</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,539</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>837</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>54</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,785</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,558</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>844</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>55</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-c81801e5-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-c81801e5-light.svg">
-  <img src="assets/calendar-c81801e5-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,751 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-10c9c76b-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-10c9c76b-light.svg">
+  <img src="assets/calendar-10c9c76b-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,785 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/flux2">flux2</a> on 9 December, 16:50 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 10 December, 05:15 IST</sub></p>
 
 ### Recently merged
 
@@ -31,12 +31,12 @@
 
 <p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.7k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.6k</sub>
 </p>
 
 <p>
 <a href="https://github.com/prisma/orm/pull/30872"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Expand contract globs written with Windows separators</b><br>
-<sub><a href="https://github.com/prisma/orm/pull/30872">prisma/orm#30872</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;47.9k</sub>
+<sub><a href="https://github.com/prisma/orm/pull/30872">prisma/orm#30872</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;47.8k</sub>
 </p>
 
 <p>
