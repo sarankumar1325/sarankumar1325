@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>3,833</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,559</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>845</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>55</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>3,836</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,560</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>846</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>56</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-5bbd493e-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-5bbd493e-light.svg">
-  <img src="assets/calendar-5bbd493e-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,833 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-8fa03a26-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-8fa03a26-light.svg">
+  <img src="assets/calendar-8fa03a26-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,836 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/opencti">opencti</a> on 10 December, 17:33 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/postgres-operator">postgres-operator</a> on 11 December, 15:23 IST</sub></p>
 
 ### Recently merged
 
@@ -54,9 +54,9 @@
 ### Commits in the last 30 days
 
 <p>
-<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>31</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
-<a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="37%" height="8" alt=""></a>&ensp;<b>29</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
-<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="36%" height="8" alt=""></a>&ensp;<b>28</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a><br>
-<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="34%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
-<a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="22%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a>
+<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>30</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
+<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="37%" height="8" alt=""></a>&ensp;<b>28</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a><br>
+<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="35%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
+<a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="32%" height="8" alt=""></a>&ensp;<b>24</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
+<a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="23%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a>
 </p>
