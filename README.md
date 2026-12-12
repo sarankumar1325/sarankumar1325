@@ -7,17 +7,22 @@
 </picture>
 
 <p>
-<b>3,836</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,560</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>846</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>56</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,209</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,665</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>937</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>57</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-8fa03a26-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-8fa03a26-light.svg">
-  <img src="assets/calendar-8fa03a26-light.svg" width="846" alt="Contribution graph for the last 12 months: 3,836 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-aaa634d9-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-aaa634d9-light.svg">
+  <img src="assets/calendar-aaa634d9-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,209 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/postgres-operator">postgres-operator</a> on 11 December, 15:23 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/oh-my-opencode-slim">oh-my-opencode-slim</a> on 12 December, 14:52 IST</sub></p>
 
 ### Recently merged
+
+<p>
+<a href="https://github.com/ultraworkers/claw-code/pull/3474"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Decode numeric character references in fetched HTML</b><br>
+<sub><a href="https://github.com/ultraworkers/claw-code/pull/3474">ultraworkers/claw-code#3474</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;194.6k</sub>
+</p>
 
 <p>
 <a href="https://github.com/nrwl/nx/pull/37576"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep Node's conditions container type in the resolve hook</b><br>
@@ -41,12 +46,7 @@
 
 <p>
 <a href="https://github.com/zellij-org/zellij/pull/5862"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Stop stdin_pump spinning after stdin EOF</b><br>
-<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.7k</sub>
-</p>
-
-<p>
-<a href="https://github.com/traefik/traefik/pull/14253"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Fix Gateway API conformance report and CRS ruleset links</b><br>
-<sub><a href="https://github.com/traefik/traefik/pull/14253">traefik/traefik#14253</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;12&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;66.1k</sub>
+<sub><a href="https://github.com/zellij-org/zellij/pull/5862">zellij-org/zellij#5862</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;36.6k</sub>
 </p>
 
 <p><sub><a href="https://github.com/search?q=author%3Asarankumar1325%20author%3Aswsarancodes%20is%3Apr%20is%3Amerged&amp;type=pullrequests">All merged pull requests</a></sub></p>
@@ -54,9 +54,9 @@
 ### Commits in the last 30 days
 
 <p>
-<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>30</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
-<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="37%" height="8" alt=""></a>&ensp;<b>28</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a><br>
-<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="35%" height="8" alt=""></a>&ensp;<b>26</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a><br>
-<a href="https://github.com/wheelgap/wheelgap"><img src="assets/bar.svg" width="32%" height="8" alt=""></a>&ensp;<b>24</b>&ensp;<a href="https://github.com/wheelgap/wheelgap">wheelgap/wheelgap</a><br>
-<a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="23%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a>
+<a href="https://github.com/ultraworkers/claw-code"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>36</b>&ensp;<a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a><br>
+<a href="https://github.com/wheelgap/tracker"><img src="assets/bar.svg" width="24%" height="8" alt=""></a>&ensp;<b>22</b>&ensp;<a href="https://github.com/wheelgap/tracker">wheelgap/tracker</a><br>
+<a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="19%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a><br>
+<a href="https://github.com/cfgaudit/cfgaudit"><img src="assets/bar.svg" width="18%" height="8" alt=""></a>&ensp;<b>16</b>&ensp;<a href="https://github.com/cfgaudit/cfgaudit">cfgaudit/cfgaudit</a><br>
+<a href="https://github.com/DiffCI/core"><img src="assets/bar.svg" width="18%" height="8" alt=""></a>&ensp;<b>16</b>&ensp;<a href="https://github.com/DiffCI/core">DiffCI/core</a>
 </p>

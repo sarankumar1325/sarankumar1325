@@ -5,15 +5,23 @@
   ],
   "calendar": {
     "start": "2025-12-07",
-    "counts": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,304,406,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,280,22,1,1,20,35,29,13,31,189,86,27,38,56,54,4]
+    "counts": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,304,406,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,245,22,1,1,18,34,29,13,22,174,86,27,38,56,54,50,389]
   },
-  "commits": 1560,
-  "merged": 846,
+  "commits": 1665,
+  "merged": 937,
   "push": {
-    "repo": "sarankumar1325/postgres-operator",
-    "at": "2026-12-11T09:53:25Z"
+    "repo": "sarankumar1325/oh-my-opencode-slim",
+    "at": "2026-12-12T09:22:17Z"
   },
   "pulls": [
+    {
+      "repo": "ultraworkers/claw-code",
+      "number": 3474,
+      "title": "fix(tools): decode numeric character references in fetched HTML",
+      "url": "https://github.com/ultraworkers/claw-code/pull/3474",
+      "stars": 194600,
+      "mergedAt": "2026-12-12T03:57:40Z"
+    },
     {
       "repo": "tauri-apps/tauri",
       "number": 16614,
@@ -43,7 +51,7 @@
       "number": 5037,
       "title": "fix(html): keep an image caption with its picture",
       "url": "https://github.com/docling-project/docling/pull/5037",
-      "stars": 71800,
+      "stars": 71900,
       "mergedAt": "2026-11-06T15:55:09Z"
     },
     {
@@ -51,7 +59,7 @@
       "number": 14253,
       "title": "Fix Gateway API conformance report and CRS ruleset links",
       "url": "https://github.com/traefik/traefik/pull/14253",
-      "stars": 66100,
+      "stars": 66000,
       "mergedAt": "2026-11-12T13:30:17Z"
     },
     {
@@ -59,7 +67,7 @@
       "number": 9573,
       "title": "MUL-8277 fix(issues): load every Gantt page when the server caps page size",
       "url": "https://github.com/multica-ai/multica/pull/9573",
-      "stars": 60100,
+      "stars": 60200,
       "mergedAt": "2026-10-27T03:52:12Z"
     },
     {
@@ -99,7 +107,7 @@
       "number": 5862,
       "title": "fix(client): stop stdin_pump spinning after stdin EOF",
       "url": "https://github.com/zellij-org/zellij/pull/5862",
-      "stars": 36700,
+      "stars": 36600,
       "mergedAt": "2026-11-18T17:04:14Z"
     },
     {
@@ -115,7 +123,7 @@
       "number": 14940,
       "title": "Fix dead community meeting and shell style guide links",
       "url": "https://github.com/k3s-io/k3s/pull/14940",
-      "stars": 34800,
+      "stars": 34700,
       "mergedAt": "2026-10-30T18:36:22Z"
     },
     {
@@ -197,37 +205,19 @@
       "url": "https://github.com/oxc-project/oxc/pull/28144",
       "stars": 23900,
       "mergedAt": "2026-10-26T09:35:40Z"
-    },
-    {
-      "repo": "huggingface/datasets",
-      "number": 9125,
-      "title": "docs: fix dead links to Hub datasets and external docs",
-      "url": "https://github.com/huggingface/datasets/pull/9125",
-      "stars": 22200,
-      "mergedAt": "2026-11-30T15:05:41Z"
     }
   ],
   "repos": {
     "month": [
       {
+        "repo": "ultraworkers/claw-code",
+        "url": "https://github.com/ultraworkers/claw-code",
+        "commits": 36
+      },
+      {
         "repo": "wheelgap/tracker",
         "url": "https://github.com/wheelgap/tracker",
-        "commits": 30
-      },
-      {
-        "repo": "cfgaudit/cfgaudit",
-        "url": "https://github.com/cfgaudit/cfgaudit",
-        "commits": 28
-      },
-      {
-        "repo": "DiffCI/core",
-        "url": "https://github.com/DiffCI/core",
-        "commits": 26
-      },
-      {
-        "repo": "wheelgap/wheelgap",
-        "url": "https://github.com/wheelgap/wheelgap",
-        "commits": 24
+        "commits": 22
       },
       {
         "repo": "swsarancodes/policy-assistant",
@@ -235,9 +225,14 @@
         "commits": 17
       },
       {
-        "repo": "glsec/glsec",
-        "url": "https://github.com/glsec/glsec",
-        "commits": 14
+        "repo": "cfgaudit/cfgaudit",
+        "url": "https://github.com/cfgaudit/cfgaudit",
+        "commits": 16
+      },
+      {
+        "repo": "DiffCI/core",
+        "url": "https://github.com/DiffCI/core",
+        "commits": 16
       },
       {
         "repo": "llm4s/llm4s",
@@ -252,7 +247,12 @@
       {
         "repo": "MervinPraison/PraisonAI",
         "url": "https://github.com/MervinPraison/PraisonAI",
-        "commits": 10
+        "commits": 13
+      },
+      {
+        "repo": "loophalt/hukix",
+        "url": "https://github.com/loophalt/hukix",
+        "commits": 12
       },
       {
         "repo": "provlift/provlift",
@@ -272,14 +272,19 @@
         "commits": 121
       },
       {
-        "repo": "swsarancodes/Manicule",
-        "url": "https://github.com/swsarancodes/Manicule",
-        "commits": 51
-      },
-      {
         "repo": "sarankumar1325/pgbot",
         "url": "https://github.com/sarankumar1325/pgbot",
         "commits": 47
+      },
+      {
+        "repo": "swsarancodes/Manicule",
+        "url": "https://github.com/swsarancodes/Manicule",
+        "commits": 45
+      },
+      {
+        "repo": "ultraworkers/claw-code",
+        "url": "https://github.com/ultraworkers/claw-code",
+        "commits": 36
       },
       {
         "repo": "wheelgap/tracker",
@@ -304,11 +309,6 @@
       {
         "repo": "llm4s/llm4s",
         "url": "https://github.com/llm4s/llm4s",
-        "commits": 17
-      },
-      {
-        "repo": "swsarancodes/policy-assistant",
-        "url": "https://github.com/swsarancodes/policy-assistant",
         "commits": 17
       }
     ]
