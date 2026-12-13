@@ -4,23 +4,31 @@
     "swsarancodes"
   ],
   "calendar": {
-    "start": "2025-12-07",
-    "counts": [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,304,406,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,245,22,1,1,18,34,29,13,22,174,86,27,38,56,54,50,389]
+    "start": "2025-12-14",
+    "counts": [0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,304,406,52,22,15,25,9,32,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,245,22,1,1,18,34,29,13,22,162,86,27,38,56,54,50,438,102]
   },
-  "commits": 1665,
-  "merged": 937,
+  "commits": 1718,
+  "merged": 982,
   "push": {
-    "repo": "sarankumar1325/oh-my-opencode-slim",
-    "at": "2026-12-12T09:22:17Z"
+    "repo": "sarankumar1325/hukix",
+    "at": "2026-12-13T04:34:56Z"
   },
   "pulls": [
     {
       "repo": "ultraworkers/claw-code",
-      "number": 3474,
-      "title": "fix(tools): decode numeric character references in fetched HTML",
-      "url": "https://github.com/ultraworkers/claw-code/pull/3474",
+      "number": 3516,
+      "title": "fix(cli): keep dots in the branch name read from git status",
+      "url": "https://github.com/ultraworkers/claw-code/pull/3516",
       "stars": 194600,
-      "mergedAt": "2026-12-12T03:57:40Z"
+      "mergedAt": "2026-12-13T03:59:04Z"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "number": 7124,
+      "title": "fix(viewer): step the star count up to M when rounding reaches 1000k",
+      "url": "https://github.com/thedotmack/claude-mem/pull/7124",
+      "stars": 122700,
+      "mergedAt": "2026-12-12T18:15:18Z"
     },
     {
       "repo": "tauri-apps/tauri",
@@ -35,7 +43,7 @@
       "number": 64666,
       "title": "[Docs] Fix dead links to moved llm-d, Dynamo, TPU, Ray and Tensorizer pages",
       "url": "https://github.com/vllm-project/vllm/pull/64666",
-      "stars": 98700,
+      "stars": 98800,
       "mergedAt": "2026-10-30T17:53:43Z"
     },
     {
@@ -64,11 +72,11 @@
     },
     {
       "repo": "multica-ai/multica",
-      "number": 9573,
-      "title": "MUL-8277 fix(issues): load every Gantt page when the server caps page size",
-      "url": "https://github.com/multica-ai/multica/pull/9573",
-      "stars": 60200,
-      "mergedAt": "2026-10-27T03:52:12Z"
+      "number": 12562,
+      "title": "fix(cli): reject timeout seconds that overflow time.Duration",
+      "url": "https://github.com/multica-ai/multica/pull/12562",
+      "stars": 60300,
+      "mergedAt": "2026-12-12T17:51:34Z"
     },
     {
       "repo": "go-gitea/gitea",
@@ -93,6 +101,22 @@
       "url": "https://github.com/prisma/orm/pull/30872",
       "stars": 47800,
       "mergedAt": "2026-11-17T22:02:50Z"
+    },
+    {
+      "repo": "can1357/oh-my-pi",
+      "number": 22590,
+      "title": "fix(utils): honor unset in .editorconfig indent properties",
+      "url": "https://github.com/can1357/oh-my-pi/pull/22590",
+      "stars": 41100,
+      "mergedAt": "2026-12-12T13:55:04Z"
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "number": 1317,
+      "title": "fix(db): keep long word-only path segments out of {token}",
+      "url": "https://github.com/BaaRai/ARTEX/pull/1317",
+      "stars": 39400,
+      "mergedAt": "2026-12-12T18:51:22Z"
     },
     {
       "repo": "solidjs/solid",
@@ -181,30 +205,6 @@
       "url": "https://github.com/tursodatabase/turso/pull/11044",
       "stars": 25500,
       "mergedAt": "2026-10-30T03:34:16Z"
-    },
-    {
-      "repo": "argoproj/argo-cd",
-      "number": 30608,
-      "title": "docs: fix typos in API field comments and Makefile",
-      "url": "https://github.com/argoproj/argo-cd/pull/30608",
-      "stars": 24800,
-      "mergedAt": "2026-10-29T19:53:13Z"
-    },
-    {
-      "repo": "uutils/coreutils",
-      "number": 16312,
-      "title": "pathchk: reject a 256-byte file name with -p, like GNU",
-      "url": "https://github.com/uutils/coreutils/pull/16312",
-      "stars": 24500,
-      "mergedAt": "2026-11-28T22:07:31Z"
-    },
-    {
-      "repo": "oxc-project/oxc",
-      "number": 28144,
-      "title": "fix(react-compiler): keep the optional chain through a non-null assertion",
-      "url": "https://github.com/oxc-project/oxc/pull/28144",
-      "stars": 23900,
-      "mergedAt": "2026-10-26T09:35:40Z"
     }
   ],
   "repos": {
@@ -212,7 +212,7 @@
       {
         "repo": "ultraworkers/claw-code",
         "url": "https://github.com/ultraworkers/claw-code",
-        "commits": 36
+        "commits": 38
       },
       {
         "repo": "wheelgap/tracker",
@@ -220,14 +220,14 @@
         "commits": 22
       },
       {
-        "repo": "swsarancodes/policy-assistant",
-        "url": "https://github.com/swsarancodes/policy-assistant",
+        "repo": "llm4s/llm4s",
+        "url": "https://github.com/llm4s/llm4s",
         "commits": 17
       },
       {
-        "repo": "cfgaudit/cfgaudit",
-        "url": "https://github.com/cfgaudit/cfgaudit",
-        "commits": 16
+        "repo": "swsarancodes/policy-assistant",
+        "url": "https://github.com/swsarancodes/policy-assistant",
+        "commits": 17
       },
       {
         "repo": "DiffCI/core",
@@ -235,9 +235,9 @@
         "commits": 16
       },
       {
-        "repo": "llm4s/llm4s",
-        "url": "https://github.com/llm4s/llm4s",
-        "commits": 14
+        "repo": "cfgaudit/cfgaudit",
+        "url": "https://github.com/cfgaudit/cfgaudit",
+        "commits": 15
       },
       {
         "repo": "swsarancodes/maniculeicons",
@@ -277,14 +277,9 @@
         "commits": 47
       },
       {
-        "repo": "swsarancodes/Manicule",
-        "url": "https://github.com/swsarancodes/Manicule",
-        "commits": 45
-      },
-      {
         "repo": "ultraworkers/claw-code",
         "url": "https://github.com/ultraworkers/claw-code",
-        "commits": 36
+        "commits": 38
       },
       {
         "repo": "wheelgap/tracker",
@@ -292,14 +287,14 @@
         "commits": 31
       },
       {
-        "repo": "wheelgap/wheelgap",
-        "url": "https://github.com/wheelgap/wheelgap",
+        "repo": "cfgaudit/cfgaudit",
+        "url": "https://github.com/cfgaudit/cfgaudit",
         "commits": 29
       },
       {
-        "repo": "cfgaudit/cfgaudit",
-        "url": "https://github.com/cfgaudit/cfgaudit",
-        "commits": 28
+        "repo": "wheelgap/wheelgap",
+        "url": "https://github.com/wheelgap/wheelgap",
+        "commits": 29
       },
       {
         "repo": "DiffCI/core",
@@ -309,6 +304,11 @@
       {
         "repo": "llm4s/llm4s",
         "url": "https://github.com/llm4s/llm4s",
+        "commits": 20
+      },
+      {
+        "repo": "swsarancodes/policy-assistant",
+        "url": "https://github.com/swsarancodes/policy-assistant",
         "commits": 17
       }
     ]
