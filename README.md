@@ -7,31 +7,36 @@
 </picture>
 
 <p>
-<b>4,486</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,821</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,072</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>59</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,509</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,844</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,092</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>60</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-9271b73b-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-9271b73b-light.svg">
-  <img src="assets/calendar-9271b73b-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,486 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-8873174a-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-8873174a-light.svg">
+  <img src="assets/calendar-8873174a-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,509 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/comark">comark</a> on 14 December, 18:30 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/external-secrets">external-secrets</a> on 15 December, 14:46 IST</sub></p>
 
 ### Recently merged
 
 <p>
 <a href="https://github.com/thedotmack/claude-mem/pull/7165"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Ignore a malformed Retry-After instead of retrying at once</b><br>
-<sub><a href="https://github.com/thedotmack/claude-mem/pull/7165">thedotmack/claude-mem#7165</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;122.9k</sub>
+<sub><a href="https://github.com/thedotmack/claude-mem/pull/7165">thedotmack/claude-mem#7165</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;123k</sub>
 </p>
 
 <p>
 <a href="https://github.com/multica-ai/multica/pull/12561"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Reject issue numbers that overflow int32 when linking PRs</b><br>
-<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;60.4k</sub>
+<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;60.5k</sub>
 </p>
 
 <p>
 <a href="https://github.com/ultraworkers/claw-code/pull/3520"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep commas inside an --agent prompt</b><br>
 <sub><a href="https://github.com/ultraworkers/claw-code/pull/3520">ultraworkers/claw-code#3520</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;194.5k</sub>
+</p>
+
+<p>
+<a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;42.3k</sub>
 </p>
 
 <p>
@@ -41,12 +46,7 @@
 
 <p>
 <a href="https://github.com/tauri-apps/tauri/pull/16614"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Pass the required argument in two Window examples</b><br>
-<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.6k</sub>
-</p>
-
-<p>
-<a href="https://github.com/prisma/orm/pull/30872"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Expand contract globs written with Windows separators</b><br>
-<sub><a href="https://github.com/prisma/orm/pull/30872">prisma/orm#30872</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;18&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;47.8k</sub>
+<sub><a href="https://github.com/tauri-apps/tauri/pull/16614">tauri-apps/tauri#16614</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;22&nbsp;Nov&nbsp;&nbsp;·&nbsp; ★&nbsp;113.7k</sub>
 </p>
 
 <p><sub><a href="https://github.com/search?q=author%3Asarankumar1325%20author%3Aswsarancodes%20is%3Apr%20is%3Amerged&amp;type=pullrequests">All merged pull requests</a></sub></p>
