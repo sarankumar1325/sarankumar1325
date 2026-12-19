@@ -5,10 +5,10 @@
   ],
   "calendar": {
     "start": "2025-12-14",
-    "counts": [0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,306,407,52,22,15,25,9,33,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,248,22,1,1,18,35,29,13,22,156,87,27,38,56,54,50,465,213,35,15,20,21,9]
+    "counts": [0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,7,0,16,4,4,1,3,9,16,13,2,5,2,3,2,1,1,0,1,1,1,0,0,1,1,3,0,1,3,11,2,4,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,7,1,0,2,2,4,0,1,0,0,0,0,0,0,0,1,0,0,5,1,5,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,2,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,19,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,2,0,1,4,3,0,8,0,6,0,10,0,3,1,1,1,0,1,2,0,2,0,0,1,2,6,0,0,0,0,0,0,0,0,0,0,0,10,15,7,3,7,3,5,7,17,12,6,1,0,0,9,33,10,14,1,12,6,4,11,14,7,0,30,17,30,6,5,2,7,9,3,2,11,0,5,0,0,0,4,5,8,0,0,8,11,1,2,2,10,1,4,0,0,3,9,1,0,0,30,66,17,30,13,20,40,50,96,58,17,14,139,307,407,52,22,15,25,9,33,7,6,51,72,326,28,12,1,7,89,30,84,16,7,2,65,7,25,7,248,22,1,1,18,35,29,13,22,156,87,27,38,56,54,50,465,213,35,15,20,21,9,1]
   },
-  "commits": 1730,
-  "merged": 1139,
+  "commits": 1732,
+  "merged": 1141,
   "push": {
     "repo": "sarankumar1325/SillyTavern",
     "at": "2026-12-18T18:06:56Z"
@@ -27,7 +27,7 @@
       "number": 7165,
       "title": "fix(retry): ignore a malformed Retry-After instead of retrying at once",
       "url": "https://github.com/thedotmack/claude-mem/pull/7165",
-      "stars": 123300,
+      "stars": 123400,
       "mergedAt": "2026-12-13T22:17:43Z"
     },
     {
@@ -75,7 +75,7 @@
       "number": 1317,
       "title": "fix(db): keep long word-only path segments out of {token}",
       "url": "https://github.com/BaaRai/ARTEX/pull/1317",
-      "stars": 46100,
+      "stars": 46300,
       "mergedAt": "2026-12-12T18:51:22Z"
     },
     {
@@ -83,7 +83,7 @@
       "number": 1360,
       "title": "fix(providers): rank _L, _XL and IQ4_NL quants in select_best_gguf",
       "url": "https://github.com/AlexsJones/llmfit/pull/1360",
-      "stars": 41500,
+      "stars": 41600,
       "mergedAt": "2026-12-14T11:29:22Z"
     },
     {
@@ -125,14 +125,6 @@
       "url": "https://github.com/zellij-org/zellij/pull/5862",
       "stars": 36700,
       "mergedAt": "2026-11-18T17:04:14Z"
-    },
-    {
-      "repo": "huggingface/diffusers",
-      "number": 15151,
-      "title": "Fix stale links to moved and renamed files",
-      "url": "https://github.com/huggingface/diffusers/pull/15151",
-      "stars": 35100,
-      "mergedAt": "2026-11-05T18:11:47Z"
     },
     {
       "repo": "k3s-io/k3s",
@@ -205,6 +197,14 @@
       "url": "https://github.com/rowboatlabs/rowboat/pull/1434",
       "stars": 18400,
       "mergedAt": "2026-12-01T11:07:57Z"
+    },
+    {
+      "repo": "VictoriaMetrics/VictoriaMetrics",
+      "number": 11851,
+      "title": "app/vmalert: keep original labels in recording rule staleness markers",
+      "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/pull/11851",
+      "stars": 18400,
+      "mergedAt": "2026-11-05T19:36:51Z"
     }
   ],
   "repos": {
@@ -223,11 +223,6 @@
         "repo": "swsarancodes/policy-assistant",
         "url": "https://github.com/swsarancodes/policy-assistant",
         "commits": 17
-      },
-      {
-        "repo": "cfgaudit/cfgaudit",
-        "url": "https://github.com/cfgaudit/cfgaudit",
-        "commits": 14
       },
       {
         "repo": "llm4s/llm4s",
@@ -250,13 +245,18 @@
         "commits": 12
       },
       {
-        "repo": "wheelgap/tracker",
-        "url": "https://github.com/wheelgap/tracker",
-        "commits": 9
-      },
-      {
         "repo": "can1357/oh-my-pi",
         "url": "https://github.com/can1357/oh-my-pi",
+        "commits": 8
+      },
+      {
+        "repo": "Paca-AI/paca",
+        "url": "https://github.com/Paca-AI/paca",
+        "commits": 8
+      },
+      {
+        "repo": "zzet/gortex",
+        "url": "https://github.com/zzet/gortex",
         "commits": 8
       }
     ],
