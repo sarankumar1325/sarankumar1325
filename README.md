@@ -11,9 +11,9 @@
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-01f3ce93-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-01f3ce93-light.svg">
-  <img src="assets/calendar-01f3ce93-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,595 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-05af7b18-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-05af7b18-light.svg">
+  <img src="assets/calendar-05af7b18-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,595 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
 <p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/Lynkr">Lynkr</a> on 19 December, 12:07 IST</sub></p>
 
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;46.8k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;47k</sub>
 </p>
 
 <p>
