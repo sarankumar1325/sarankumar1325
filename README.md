@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>4,595</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,735</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,144</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>64</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,597</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,737</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,145</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>65</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-05af7b18-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-05af7b18-light.svg">
-  <img src="assets/calendar-05af7b18-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,595 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-475b0397-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-475b0397-light.svg">
+  <img src="assets/calendar-475b0397-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,597 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/Lynkr">Lynkr</a> on 19 December, 12:07 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/agav">agav</a> on 20 December, 11:06 IST</sub></p>
 
 ### Recently merged
 
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;47k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;47.2k</sub>
 </p>
 
 <p>
