@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>4,623</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,758</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,159</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>67</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,625</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,760</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,161</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>68</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-793b9d3d-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-793b9d3d-light.svg">
-  <img src="assets/calendar-793b9d3d-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,623 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-f6c38639-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-f6c38639-light.svg">
+  <img src="assets/calendar-f6c38639-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,625 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/fleet">fleet</a> on 22 December, 22:50 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/Windows-MCP">Windows-MCP</a> on 23 December, 09:30 IST</sub></p>
 
 ### Recently merged
 
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;49.8k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;50.1k</sub>
 </p>
 
 <p>
