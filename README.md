@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>4,856</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,794</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,188</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>70</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,861</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,799</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,192</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>70</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-66e105b8-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-66e105b8-light.svg">
-  <img src="assets/calendar-66e105b8-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,856 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-f14007ba-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-f14007ba-light.svg">
+  <img src="assets/calendar-f14007ba-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,861 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/insideout">insideout</a> on 25 December, 10:06 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 25 December, 21:33 IST</sub></p>
 
 ### Recently merged
 
@@ -26,12 +26,12 @@
 
 <p>
 <a href="https://github.com/multica-ai/multica/pull/12561"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Reject issue numbers that overflow int32 when linking PRs</b><br>
-<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;61.7k</sub>
+<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;61.8k</sub>
 </p>
 
 <p>
 <a href="https://github.com/AlexsJones/llmfit/pull/1360"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Rank _L, _XL and IQ4_NL quants in select_best_gguf</b><br>
-<sub><a href="https://github.com/AlexsJones/llmfit/pull/1360">AlexsJones/llmfit#1360</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;41.9k</sub>
+<sub><a href="https://github.com/AlexsJones/llmfit/pull/1360">AlexsJones/llmfit#1360</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;42k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;51.9k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;52.5k</sub>
 </p>
 
 <p>
