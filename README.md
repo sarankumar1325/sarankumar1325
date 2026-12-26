@@ -7,13 +7,13 @@
 </picture>
 
 <p>
-<b>4,867</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,805</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,194</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>71</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,874</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,812</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,194</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>71</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-e744215d-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-e744215d-light.svg">
-  <img src="assets/calendar-e744215d-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,867 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-a5adf80c-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-a5adf80c-light.svg">
+  <img src="assets/calendar-a5adf80c-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,874 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
 <p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 25 December, 21:33 IST</sub></p>
 
@@ -26,7 +26,7 @@
 
 <p>
 <a href="https://github.com/multica-ai/multica/pull/12561"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Reject issue numbers that overflow int32 when linking PRs</b><br>
-<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;61.8k</sub>
+<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;61.9k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;53k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;53.3k</sub>
 </p>
 
 <p>
@@ -57,6 +57,6 @@
 <a href="https://github.com/ultraworkers/claw-code"><img src="assets/bar.svg" width="40%" height="8" alt=""></a>&ensp;<b>41</b>&ensp;<a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a><br>
 <a href="https://github.com/loophalt/hukix"><img src="assets/bar.svg" width="18%" height="8" alt=""></a>&ensp;<b>18</b>&ensp;<a href="https://github.com/loophalt/hukix">loophalt/hukix</a><br>
 <a href="https://github.com/swsarancodes/policy-assistant"><img src="assets/bar.svg" width="17%" height="8" alt=""></a>&ensp;<b>17</b>&ensp;<a href="https://github.com/swsarancodes/policy-assistant">policy-assistant</a><br>
-<a href="https://github.com/llm4s/llm4s"><img src="assets/bar.svg" width="14%" height="8" alt=""></a>&ensp;<b>14</b>&ensp;<a href="https://github.com/llm4s/llm4s">llm4s/llm4s</a><br>
-<a href="https://github.com/swsarancodes/maniculeicons"><img src="assets/bar.svg" width="14%" height="8" alt=""></a>&ensp;<b>14</b>&ensp;<a href="https://github.com/swsarancodes/maniculeicons">maniculeicons</a>
+<a href="https://github.com/CaviraOSS/LongMemory"><img src="assets/bar.svg" width="14%" height="8" alt=""></a>&ensp;<b>14</b>&ensp;<a href="https://github.com/CaviraOSS/LongMemory">CaviraOSS/LongMemory</a><br>
+<a href="https://github.com/llm4s/llm4s"><img src="assets/bar.svg" width="14%" height="8" alt=""></a>&ensp;<b>14</b>&ensp;<a href="https://github.com/llm4s/llm4s">llm4s/llm4s</a>
 </p>
