@@ -10,8 +10,8 @@
   "commits": 1828,
   "merged": 1210,
   "push": {
-    "repo": "sarankumar1325/helmfile",
-    "at": "2026-12-27T01:30:20Z"
+    "repo": "sarankumar1325/cozystack",
+    "at": "2026-12-27T12:01:40Z"
   },
   "pulls": [
     {
@@ -19,7 +19,7 @@
       "number": 3520,
       "title": "fix(claw-analog): keep commas inside an --agent prompt",
       "url": "https://github.com/ultraworkers/claw-code/pull/3520",
-      "stars": 194100,
+      "stars": 194000,
       "mergedAt": "2026-12-13T05:14:21Z"
     },
     {
@@ -67,7 +67,7 @@
       "number": 1317,
       "title": "fix(db): keep long word-only path segments out of {token}",
       "url": "https://github.com/BaaRai/ARTEX/pull/1317",
-      "stars": 54100,
+      "stars": 54500,
       "mergedAt": "2026-12-12T18:51:22Z"
     },
     {
