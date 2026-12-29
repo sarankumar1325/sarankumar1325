@@ -7,21 +7,21 @@
 </picture>
 
 <p>
-<b>4,912</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,852</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,230</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>74</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,913</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,853</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,231</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>74</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-6dde7006-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-6dde7006-light.svg">
-  <img src="assets/calendar-6dde7006-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,912 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-a11aeaac-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-a11aeaac-light.svg">
+  <img src="assets/calendar-a11aeaac-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,913 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/connect-helm-charts">connect-helm-charts</a> on 29 December, 10:45 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 29 December, 22:21 IST</sub></p>
 
 ### Recently merged
 
 <p>
 <a href="https://github.com/HKUDS/DeepTutor/pull/3469"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Read 1分30秒 as one duration</b><br>
-<sub><a href="https://github.com/HKUDS/DeepTutor/pull/3469">HKUDS/DeepTutor#3469</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;28&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;69.8k</sub>
+<sub><a href="https://github.com/HKUDS/DeepTutor/pull/3469">HKUDS/DeepTutor#3469</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;28&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;69.9k</sub>
 </p>
 
 <p>
@@ -31,7 +31,7 @@
 
 <p>
 <a href="https://github.com/multica-ai/multica/pull/12561"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Reject issue numbers that overflow int32 when linking PRs</b><br>
-<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;62.2k</sub>
+<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;62.3k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;56.9k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;58k</sub>
 </p>
 
 <p>
