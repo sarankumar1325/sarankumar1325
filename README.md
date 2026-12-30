@@ -7,15 +7,15 @@
 </picture>
 
 <p>
-<b>4,913</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,853</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,231</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>74</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
+<b>4,917</b>&nbsp;contributions&nbsp;in&nbsp;the&nbsp;last&nbsp;year&nbsp;&nbsp;·&nbsp; <b>1,857</b>&nbsp;commits&nbsp;&nbsp;·&nbsp; <b>1,235</b>&nbsp;pull&nbsp;requests&nbsp;merged&nbsp;&nbsp;·&nbsp; <b>74</b>&nbsp;days&nbsp;in&nbsp;a&nbsp;row
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-a11aeaac-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-a11aeaac-light.svg">
-  <img src="assets/calendar-a11aeaac-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,913 contributions across @sarankumar1325 and @swsarancodes.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/calendar-5c6e1956-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/calendar-5c6e1956-light.svg">
+  <img src="assets/calendar-5c6e1956-light.svg" width="846" alt="Contribution graph for the last 12 months: 4,917 contributions across @sarankumar1325 and @swsarancodes.">
 </picture>
-<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/docs-1">docs-1</a> on 29 December, 22:21 IST</sub></p>
+<p><sub>Counting <a href="https://github.com/sarankumar1325">@sarankumar1325</a> and <a href="https://github.com/swsarancodes">@swsarancodes</a>&nbsp;&nbsp;·&nbsp; last push to <a href="https://github.com/sarankumar1325/atuin">atuin</a> on 30 December, 06:03 IST</sub></p>
 
 ### Recently merged
 
@@ -26,12 +26,12 @@
 
 <p>
 <a href="https://github.com/thedotmack/claude-mem/pull/7165"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Ignore a malformed Retry-After instead of retrying at once</b><br>
-<sub><a href="https://github.com/thedotmack/claude-mem/pull/7165">thedotmack/claude-mem#7165</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;124.5k</sub>
+<sub><a href="https://github.com/thedotmack/claude-mem/pull/7165">thedotmack/claude-mem#7165</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;124.6k</sub>
 </p>
 
 <p>
 <a href="https://github.com/multica-ai/multica/pull/12561"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Reject issue numbers that overflow int32 when linking PRs</b><br>
-<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;62.3k</sub>
+<sub><a href="https://github.com/multica-ai/multica/pull/12561">multica-ai/multica#12561</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;14&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;62.4k</sub>
 </p>
 
 <p>
@@ -41,7 +41,7 @@
 
 <p>
 <a href="https://github.com/BaaRai/ARTEX/pull/1317"><img src="assets/merged.svg" width="16" height="16" align="absmiddle" alt="Merged"></a>&ensp;<b>Keep long word-only path segments out of {token}</b><br>
-<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;58k</sub>
+<sub><a href="https://github.com/BaaRai/ARTEX/pull/1317">BaaRai/ARTEX#1317</a>&nbsp;&nbsp;·&nbsp; merged&nbsp;13&nbsp;Dec&nbsp;&nbsp;·&nbsp; ★&nbsp;58.6k</sub>
 </p>
 
 <p>
